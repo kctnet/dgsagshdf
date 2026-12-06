@@ -119,7 +119,7 @@ public final class ChatParser {
 
     private static void debugSay(String s) {
         Minecraft mc = Minecraft.getInstance();
-        if (mc.player != null) mc.player.displayClientMessage(Component.literal("[KDR] " + s), false);
+        if (mc.player != null) mc.player.sendSystemMessage(Component.literal("[KDR] " + s));
     }
 
     private static String opt(Matcher m, String group) {
