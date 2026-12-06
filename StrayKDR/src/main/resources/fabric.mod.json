@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "straykdr",
+  "version": "${version}",
+  "name": "Stray KDR - Clan War Tracker",
+  "description": "Tracks clan and player KDR, peaks and the war score during clan wars on stray.gg.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.straykdr.StrayKdrMod"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
